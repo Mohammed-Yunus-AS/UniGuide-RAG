@@ -120,3 +120,28 @@ The paper draft is in `research/UniGuide-RAG_Research_Paper_Draft.md`. It distin
 ## 10. Current limitations
 
 This is an academic prototype, not a production-ready campus deployment. It uses a local JSON store, has no authentication or multi-user access controls, does not perform OCR, does not automatically authenticate a document or confirm that it is the latest version, and has only a small synthetic demonstration corpus. These limitations must be acknowledged in the research paper.
+
+## 11. Academic Deliverables
+
+This repository contains the academic documentation associated with UniGuide-RAG.
+
+### Project Report
+Complete project documentation, including objectives, methodology, architecture, implementation, testing and results.
+
+File: `documentation/UniGuide-RAG_Project_Report.docx`
+
+### Research Paper
+Research paper describing the proposed system, methodology, experimental evaluation, results and limitations.
+
+File: `research/UniGuide-RAG_Research_Paper.docx`
+
+### Patent Specification
+Academic draft of an Indian Patent Complete Specification (Form 2).
+
+File: `patent/UniGuide-RAG_Indian_Patent_Form2.docx`
+
+**Note:** The patent specification is an academic draft. It has not been filed or granted. Patent eligibility requires professional legal review.
+
+### Dataset Notice
+The demonstration dataset uses a fictional institution named Northstar Demo University. Its policies and information are synthetic and are not official university records.
+
